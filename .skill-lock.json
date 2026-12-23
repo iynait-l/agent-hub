@@ -1,0 +1,44 @@
+{
+  "dismissed": {},
+  "skills": {
+    "market-environment-analysis": {
+      "installedAt": "2026-08-25T09:07:31.715Z",
+      "skillFolderHash": "5aa07a55dceb8f470228f135e649256ecfe54887",
+      "skillPath": "skills/market-environment-analysis/SKILL.md",
+      "source": "Wind-Information-Co-Ltd/wind-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Wind-Information-Co-Ltd/wind-skills.git",
+      "updatedAt": "2026-08-25T09:07:31.715Z"
+    },
+    "post-market-debrief": {
+      "installedAt": "2026-07-16T06:19:06.475Z",
+      "skillFolderHash": "40752895fd9fd1310ad8299f51516767c06594c2",
+      "skillPath": "skills/post-market-debrief/SKILL.md",
+      "source": "Wind-Information-Co-Ltd/wind-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Wind-Information-Co-Ltd/wind-skills.git",
+      "updatedAt": "2026-07-16T06:19:06.475Z"
+    },
+    "wind-find-finance-skill": {
+      "commit": "1f5cccc085751a6580eb43bec8d3ba344fdb4675",
+      "installedAt": "2026-06-30T01:00:52.871Z",
+      "skillFolderHash": "d8c4dc91f3055ab763bfc9995f06616f36302ce338591ab21ed8bd516faabbb6",
+      "skillPath": "skills/wind-find-finance-skill/SKILL.md",
+      "source": "https://gitee.com/wind_info/wind-skills.git",
+      "sourceType": "git",
+      "sourceUrl": "https://gitee.com/wind_info/wind-skills.git",
+      "updatedAt": "2026-12-10T02:58:24.522Z"
+    },
+    "wind-mcp-skill": {
+      "commit": "82ce9a266ce7c2541b23fe4076d6c420a834bb17",
+      "installedAt": "2026-06-30T01:01:13.601Z",
+      "skillFolderHash": "c95b32c18b3b70982ec31899a9d79d30266865819eb7bd8bcaefed5fcc593778",
+      "skillPath": "skills/wind-mcp-skill/SKILL.md",
+      "source": "https://gitee.com/wind_info/wind-skills.git",
+      "sourceType": "git",
+      "sourceUrl": "https://gitee.com/wind_info/wind-skills.git",
+      "updatedAt": "2026-12-22T13:25:33.230Z"
+    }
+  },
+  "version": 3
+}

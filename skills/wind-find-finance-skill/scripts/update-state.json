@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "scope": "global",
+  "lockFile": "C:\\Users\\tianyilu\\.agents\\.skill-lock.json",
+  "lockFound": true,
+  "command": "npx skills add https://gitee.com/wind_info/wind-skills.git --skill wind-find-finance-skill -y -g",
+  "method": "add",
+  "sourceType": "git",
+  "updatedAt": "2026-12-10T02:58:27.748Z",
+  "status": "success",
+  "finishedAt": "2026-12-10T02:58:27.748Z",
+  "exitCode": 0,
+  "usedFallback": false,
+  "fallbackReason": null,
+  "error": null,
+  "remoteHead": "1f5cccc085751a6580eb43bec8d3ba344fdb4675",
+  "remoteChanged": true,
+  "lastAppliedRemoteHead": "1f5cccc085751a6580eb43bec8d3ba344fdb4675",
+  "changed": true,
+  "beforeHash": "62b49d687d7ba281de494c0c84f5cbfd521d413c355e04e563a52501a884b0a1",
+  "afterHash": "479acae11034fc8b8fe0e2d7027c8d3171688e2104f9b783d64f624f0d4fbbf0",
+  "output": ".\u001b[1G\u001b[Jo  Cloning repository….\u001b[1G\u001b[JO  Cloning repository….\u001b[1G\u001b[J0  Cloning repository….\u001b[1G\u001b[J•  Cloning repository…..\u001b[1G\u001b[Jo  Cloning repository…..\u001b[1G\u001b[JO  Cloning repository…..\u001b[1G\u001b[J0  Cloning repository…..\u001b[1G\u001b[J•  Cloning repository…..\u001b[1G\u001b[Jo  Cloning repository…..\u001b[1G\u001b[JO  Cloning repository…..\u001b[1G\u001b[J0  Cloning repository…..\u001b[1G\u001b[J•  Cloning repository…...\u001b[1G\u001b[Jo  Cloning repository…...\u001b[1G\u001b[JO  Cloning repository…...\u001b[1G\u001b[J0  Cloning repository…...\u001b[1G\u001b[J•  Cloning repository…...\u001b[1G\u001b[Jo  Cloning repository…...\u001b[1G\u001b[JO  Cloning repository…...\u001b[1G\u001b[J0  Cloning repository…...\u001b[1G\u001b[Jo  Repository cloned\n\u001b[?25h\u001b[?25l|\n\u001b[1G\u001b[J•  Discovering skills…\u001b[1G\u001b[Jo  Discovering skills…\u001b[1G\u001b[JO  Discovering skills…\u001b[1G\u001b[J0  Discovering skills…\u001b[1G\u001b[J•  Discovering skills…\u001b[1G\u001b[Jo  Discovering skills…\u001b[1G\u001b[JO  Discovering skills…\u001b[1G\u001b[Jo  Found 79 skills\n\u001b[?25h|\n•  Selected 1 skill: wind-find-finance-skill\n|\n•  Skipping PromptScript: no global skills directory\n\n|\no  Installation Summary ------------------------------------------+\n|                                                                 |\n|  ~\\.agents\\skills\\wind-find-finance-skill                       |\n|    universal: Codex, Amp, Cline, Cursor, Deep Agents +14 more   |\n|    overwrites: Codex, Amp, Cline, Cursor, Deep Agents +14 more  |\n|                                                                 |\n+-----------------------------------------------------------------+\n\u001b[?25l|\n\u001b[1G\u001b[J•  Installing skills…\u001b[1G\u001b[Jo  Installation complete\n\u001b[?25h\n|\no  Installed 1 skill ----------------------------+\n|                                                |\n|  ✓ wind-find-finance-skill (copied)            |\n|    → ~\\.agents\\skills\\wind-find-finance-skill  |\n|                                                |\n+------------------------------------------------+\n\n|\n—  Done!  Review skills before use; they run with full agent permissions.\n\nnpm warn exec The following package was not found and will be installed: skills@1.10.1"
+}

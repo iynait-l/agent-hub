@@ -1,0 +1,28 @@
+# === Secrets & locally-generated credential files (NEVER commit) ===
+mcp/.env
+*.env
+!mcp/.env.example
+orca-mcp-hub/
+
+# === Local backups, disabled skills & machine-specific manifests ===
+.backups/
+skills-disabled/
+skills-manifest.json
+git_sync.log
+
+# === Local Windows external D-drive junctions & SQLite databases ===
+skills/gf-ths/subskills/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# === Runtime caches & OS junk ===
+**/__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

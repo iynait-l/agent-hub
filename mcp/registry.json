@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "description": "Unified portable MCP registry dynamically exposed to Paseo agents via paseo-mcp-hub",
+  "servers": {
+    "citics-research": {
+      "enabled": true,
+      "type": "http",
+      "url": "https://research.citics.com/mcp/${CITICS_RESEARCH_TOKEN}",
+      "providers": [
+        "*"
+      ],
+      "excludeProviders": [],
+      "cwdIncludes": [],
+      "notes": "M1: 中信证券研究部研报与观点检索 MCP"
+    },
+    "tushareMcp": {
+      "enabled": true,
+      "type": "http",
+      "url": "https://api.tushare.pro/mcp/?token=${TUSHARE_MCP_TOKEN}",
+      "providers": [
+        "*"
+      ],
+      "excludeProviders": [],
+      "cwdIncludes": [],
+      "notes": "M2: Tushare 金融数据 MCP"
+    }
+  }
+}

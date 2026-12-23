@@ -1,0 +1,192 @@
+{
+  "source_document": "“盈利洞察录”系列·A股2026年三季报分析—成长的阵痛，白马的重估.docx",
+  "topic": "税率调整、税款补缴对个别行业盈利产生了冲击，但整体影响有限",
+  "fact_precedence": "DOCX, not PPTX",
+  "style_precedence": "style_master.pptx + explicit Black/Lato and palette overrides, not report visuals",
+  "overall_thesis": "历史税务审查带来集中补税，但全A税负尚未显示全面抬升，持续性调整集中于个别行业。",
+  "slide_count": 3,
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_id": "diagram_fullwidth",
+      "title": "历史税务审查与税率调整的财报影响期不同",
+      "thesis": "补税及相关调整可能涉及历史期间，税则变化通常从生效日影响未来报表。",
+      "bullets": [
+        {
+          "text": "历史税务审查涉及补税及相关责任，重大前期差错可按准则追溯重述。",
+          "source_anchors": [
+            "body:48"
+          ]
+        },
+        {
+          "text": "税率税则调整一般自生效日起影响财务报表，不能与历史追缴混同。",
+          "source_anchors": [
+            "body:48"
+          ]
+        },
+        {
+          "text": "“金税四期”强化数据交叉核验，使历史涉税问题更易集中暴露。",
+          "source_anchors": [
+            "body:50"
+          ]
+        }
+      ],
+      "exhibits": [
+        {
+          "source_id": "图15",
+          "display_title": "历史税务审查和税率税则调整的报表影响路径",
+          "purpose": "解释历史性审查与前瞻性税则变更的会计处理路径",
+          "transformation": "reconstruct_diagram_if_fully_verifiable_else_original_image",
+          "editability_status": "source is image; native redraw requires label/arrow-by-arrow verification",
+          "source_note": "资料来源：国家税务总局，中信证券研究部",
+          "data_quality": "qualitative diagram; check that restatement is conditional on materiality"
+        }
+      ],
+      "review_notes": [
+        "Full-width diagram area; do not add decorative icons or alter institutional header rule."
+      ]
+    },
+    {
+      "slide_number": 2,
+      "layout_id": "bar_plus_table",
+      "title": "A股补税规模接近上年三倍，行业影响分化",
+      "thesis": "补缴事项显著增加，但集中于少数行业，持续性税则变化也主要针对特定业务。",
+      "bullets": [
+        {
+          "text": "截至2026年11月6日，164家公司披露181份补税相关公告。",
+          "source_anchors": [
+            "body:54"
+          ]
+        },
+        {
+          "text": "补税、滞纳金及罚金共114.6亿元，接近2025年38.6亿元的三倍。",
+          "source_anchors": [
+            "body:54"
+          ]
+        },
+        {
+          "text": "金额集中于医药、农林牧渔、钢铁，持续税则调整涉及少数行业。",
+          "source_anchors": [
+            "body:54",
+            "body:59"
+          ]
+        }
+      ],
+      "exhibits": [
+        {
+          "source_id": "图16",
+          "display_title": "补税集中在医药、农林牧渔、钢铁的个别公司",
+          "purpose": "显示行业集中度与量级",
+          "transformation": "native_bar_chart_from_word_chart_data",
+          "editability_status": "source Word native chart",
+          "series_order_colors": [
+            "#000066"
+          ],
+          "source_note": "资料来源：Wind，中信证券研究部；注：数据截至2026-11-06，单位：亿元。",
+          "data_quality": "keep all industry category labels, exact underlying amounts and the 'other' aggregation"
+        },
+        {
+          "source_id": "表3",
+          "display_title": "2026年主要税收调整（节选）",
+          "purpose": "对比持续性调整与特定税种、税则变化",
+          "transformation": "editable_selected_rows_table",
+          "selected_industries": [
+            "电信",
+            "电池（消费税）",
+            "生物制药",
+            "光伏",
+            "新能源车"
+          ],
+          "editability_status": "source structured Word table",
+          "source_note": "资料来源：国家税务总局，中信证券研究部；注：仅列示部分有代表性调整。",
+          "data_quality": "preserve full effective dates and tax exception notes for selected rows"
+        }
+      ],
+      "review_notes": [
+        "The example slide 2 currently has bullet/header overlap: rewrite and reserve clear gap.",
+        "The table selection is not exhaustive and must be marked 节选."
+      ]
+    },
+    {
+      "slide_number": 3,
+      "layout_id": "dual_line",
+      "title": "全A整体税负基本持平，补税冲击偏局部",
+      "thesis": "尽管补税规模抬升，TTM现金及有效所得税率均未显示全市场税负异常跳升。",
+      "bullets": [
+        {
+          "text": "2026Q3全A非金融两油现金税负率TTM为4.84%，环比降0.01个百分点。",
+          "source_anchors": [
+            "body:57"
+          ]
+        },
+        {
+          "text": "同期该口径有效所得税率TTM为18.89%，今年未异常加速上升。",
+          "source_anchors": [
+            "body:57"
+          ]
+        },
+        {
+          "text": "整体税负延续平稳，历史补税主要影响个别公司的当期表现。",
+          "source_anchors": [
+            "body:56",
+            "body:57",
+            "body:59"
+          ]
+        }
+      ],
+      "exhibits": [
+        {
+          "source_id": "图18",
+          "display_title": "26Q3现金税负率TTM环比接近持平",
+          "purpose": "检验全市场现金税负是否异常抬升",
+          "transformation": "native_line_chart_from_word_chart_data",
+          "editability_status": "source Word native chart",
+          "series_order_colors": [
+            "#000066",
+            "#01A5D1",
+            "#6E7F86"
+          ],
+          "source_note": "资料来源：Wind，中信证券研究部；注：2026Q3，现金税负率TTM=支付的各项税费TTM合计/营业收入TTM合计。",
+          "data_quality": "keep each line's correct universe and 2024Q4–2026Q3 timing"
+        },
+        {
+          "source_id": "图19",
+          "display_title": "26Q3有效所得税率TTM环比小幅增加",
+          "purpose": "检验应计口径所得税率的变化",
+          "transformation": "native_line_chart_from_word_chart_data",
+          "editability_status": "source Word native chart",
+          "series_order_colors": [
+            "#000066",
+            "#01A5D1",
+            "#6E7F86"
+          ],
+          "source_note": "资料来源：Wind，中信证券研究部；注：2026Q3，有效所得税率TTM=所得税费用TTM合计/利润总额TTM合计。",
+          "data_quality": "Report figure source note and example slide mistakenly label 所得税费用/利润总额 as 现金税负率; report body correctly defines it as 有效所得税率. Correct label only, preserve verified denominator and log editorial correction."
+        }
+      ],
+      "review_notes": [
+        "The two charts have different Y-axis ranges; never imply a common y-axis scale.",
+        "The example slide 3 currently has bullet/header overlap: remove overflow."
+      ]
+    }
+  ],
+  "quality_gates": {
+    "claim_traceability": "all bullet source anchors resolve in tax_source_index.json",
+    "exhibit_traceability": "all figure/table IDs resolve",
+    "fonts": {
+      "cjk": "黑体",
+      "latin_and_digits": "Lato"
+    },
+    "chart_series_color_order": [
+      "#000066",
+      "#01A5D1",
+      "#6E7F86",
+      "#D9E2F7",
+      "#A8C3E4",
+      "#C3F2FF",
+      "#263851",
+      "#356BAC"
+    ],
+    "visual": "render each slide; no text collisions, clipping, overfull tables or missing footers"
+  }
+}

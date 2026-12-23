@@ -1,0 +1,4 @@
+interface:
+  display_name: "卖方策略段落补全"
+  short_description: "依据主旨句、材料与图表数据补全专业卖方股票策略分析段落"
+  default_prompt: "Use $complete-sell-side-strategy-paragraphs to complete a professional Chinese sell-side equity strategy paragraph from the thesis sentence, source materials, and chart data."

@@ -1,0 +1,7 @@
+interface:
+  display_name: "广发同花顺ETF周报路由"
+  short_description: "统一路由周报提纲、热点、后市展望与DOCX增量更新，优先近期条目"
+  default_prompt: "使用 $gf-ths，根据我的要求处理周报写作或检查新DOCX并更新ETF数据库；选品和理由优先参考近期条目。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+{
+  "id": "paseo-mcp-hub",
+  "name": "Agent MCP & Memory Hub",
+  "description": "Dynamically injects portable MCP servers from ~/.agents/mcp/registry.json, layered shared memory (global + cwd-matched project MEMORY.md), and memory_search / memory_save tools into Paseo agents.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.21.4"
+  }
+}

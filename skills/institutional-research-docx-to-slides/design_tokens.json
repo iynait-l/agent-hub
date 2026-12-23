@@ -1,0 +1,253 @@
+{
+  "version": "2.3",
+  "reference_asset": "assets/format_reference.pptx",
+  "original_reference_name": "260927聚焦-lty部分.pptx",
+  "reference_sha256": "f7809235468622e772aa9b304b3201f04f6589397ddc5ec4370218f7b67ce39f",
+  "canvas_emu": {
+    "cx": 13442950,
+    "cy": 7561263
+  },
+  "fonts": {
+    "CJK": "黑体",
+    "Latin_digits": "Lato"
+  },
+  "typography": {
+    "body_pt": 16,
+    "body_line_spacing_pct": 120,
+    "body_space_before_pt": 10,
+    "body_margin_left_emu": 385763,
+    "body_hanging_indent_emu": -385763,
+    "panel_title_pt": 15,
+    "panel_title_bold": true,
+    "exhibit_text_pt": 12,
+    "source_caption_pt": 9,
+    "main_title_policy": "match the selected reference slide; 30pt and 28pt in current default"
+  },
+  "caption_policy": "one paragraph; no explicit newline before 注; retain source note only",
+  "line_chart_policy": "smooth=true at chart and series level; keep observations unchanged",
+  "scatter_policy": "markers only, unconnected",
+  "extra_notes": false,
+  "default_deliverables": [
+    "pptx"
+  ],
+  "series_palette_order_excel_and_no_reference": [
+    "#000066",
+    "#01A5D1",
+    "#6E7F86",
+    "#D9E2F7",
+    "#A8C3E4",
+    "#C3F2FF",
+    "#263851",
+    "#356BAC"
+  ],
+  "pptx_reference_palette_policy": "preserve reference chart series colors and order",
+  "layouts": {
+    "paired_charts": {
+      "reference_slide": 1,
+      "objects": [
+        {
+          "id": "9",
+          "name": "内容占位符 9",
+          "geometry_emu": {
+            "x": "368301",
+            "y": "980959",
+            "cx": "12698107",
+            "cy": "940047"
+          }
+        },
+        {
+          "id": "5",
+          "name": "Title 1",
+          "geometry_emu": {
+            "x": "384174",
+            "y": "36215",
+            "cx": "12313325",
+            "cy": "874567"
+          }
+        },
+        {
+          "id": "2",
+          "name": "单圆角矩形 3",
+          "geometry_emu": {
+            "x": "368300",
+            "y": "2289671",
+            "cx": "6126870",
+            "cy": "266824"
+          }
+        },
+        {
+          "id": "3",
+          "name": "Text Box 31",
+          "geometry_emu": {
+            "x": "368300",
+            "y": "6731000",
+            "cx": "6108700",
+            "cy": "203200"
+          }
+        },
+        {
+          "id": "4",
+          "name": "单圆角矩形 3",
+          "geometry_emu": {
+            "x": "6947693",
+            "y": "2289671",
+            "cx": "6128907",
+            "cy": "266824"
+          }
+        },
+        {
+          "id": "6",
+          "name": "Text Box 31",
+          "geometry_emu": {
+            "x": "6947693",
+            "y": "6732943",
+            "cx": "6118715",
+            "cy": "211633"
+          }
+        },
+        {
+          "id": "7",
+          "name": "图表 6",
+          "geometry_emu": {
+            "x": "369589",
+            "y": "2556495",
+            "cx": "6107411",
+            "cy": "4176448"
+          }
+        },
+        {
+          "id": "10",
+          "name": "图表 9",
+          "geometry_emu": {
+            "x": "6965952",
+            "y": "2556495",
+            "cx": "6100456",
+            "cy": "4176448"
+          }
+        }
+      ]
+    },
+    "line_plus_table": {
+      "reference_slide": 2,
+      "objects": [
+        {
+          "id": "9",
+          "name": "内容占位符 9",
+          "geometry_emu": {
+            "x": "368301",
+            "y": "980959",
+            "cx": "12698107",
+            "cy": "940047"
+          }
+        },
+        {
+          "id": "5",
+          "name": "Title 1",
+          "geometry_emu": {
+            "x": "384174",
+            "y": "36215",
+            "cx": "12313325",
+            "cy": "874567"
+          }
+        },
+        {
+          "id": "2",
+          "name": "单圆角矩形 3",
+          "geometry_emu": {
+            "x": "368300",
+            "y": "2289671",
+            "cx": "6126870",
+            "cy": "266824"
+          }
+        },
+        {
+          "id": "3",
+          "name": "Text Box 31",
+          "geometry_emu": {
+            "x": "368300",
+            "y": "6731000",
+            "cx": "6108700",
+            "cy": "203200"
+          }
+        },
+        {
+          "id": "4",
+          "name": "单圆角矩形 3",
+          "geometry_emu": {
+            "x": "6947693",
+            "y": "2289671",
+            "cx": "6128907",
+            "cy": "266824"
+          }
+        },
+        {
+          "id": "6",
+          "name": "Text Box 31",
+          "geometry_emu": {
+            "x": "6947693",
+            "y": "6732943",
+            "cx": "6118715",
+            "cy": "211633"
+          }
+        },
+        {
+          "id": "8",
+          "name": "图表 7",
+          "geometry_emu": {
+            "x": "366350",
+            "y": "2628503",
+            "cx": "6128820",
+            "cy": "4032448"
+          }
+        },
+        {
+          "id": "12",
+          "name": "表格 11",
+          "geometry_emu": {
+            "x": "6947693",
+            "y": "2732293",
+            "cx": "6128908",
+            "cy": "3928656"
+          }
+        }
+      ]
+    }
+  },
+  "table_policy": {
+    "format_authority": "source DOCX report, including resolved inherited styles",
+    "default_font_pt": 12,
+    "font_size_may_change": "only when needed for the table to fit legibly; record a private fit exception",
+    "text_color": "#000066",
+    "preserve": [
+      "column proportions",
+      "merges",
+      "border placement and weights",
+      "fills",
+      "header treatment",
+      "alignment",
+      "bold emphasis"
+    ],
+    "powerpoint_default_table_style": false,
+    "example_docx_grid_proportions": [
+      993,
+      1701,
+      2551,
+      2552
+    ],
+    "example_horizontal_rule_pt": 0.5,
+    "horizontal_rule_policy": {
+      "source_black_to": "#000066",
+      "all_other_colors": "preserve exactly from the source DOCX",
+      "current_source_black_colors": [
+        "#000000",
+        "#0D0D0D"
+      ],
+      "current_source_red_preserved": "#C00000"
+    }
+  },
+  "pptx_metadata": {
+    "author": "publications@clsa.com",
+    "last_saved_by": "Tianyi Lu",
+    "application": "Microsoft Office PowerPoint"
+  }
+}

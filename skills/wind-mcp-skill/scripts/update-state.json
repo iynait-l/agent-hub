@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-22",
+  "scope": "global",
+  "lockFile": "C:\\Users\\tianyilu\\.agents\\.skill-lock.json",
+  "lockFound": true,
+  "command": "npx skills add https://gitee.com/wind_info/wind-skills.git --skill wind-mcp-skill -y -g",
+  "method": "add",
+  "sourceType": "git",
+  "updatedAt": "2026-12-22T13:25:33.460Z",
+  "status": "success",
+  "finishedAt": "2026-12-22T13:25:33.459Z",
+  "exitCode": 0,
+  "usedFallback": false,
+  "fallbackReason": null,
+  "error": null,
+  "remoteHead": "82ce9a266ce7c2541b23fe4076d6c420a834bb17",
+  "remoteChanged": true,
+  "lastAppliedRemoteHead": "82ce9a266ce7c2541b23fe4076d6c420a834bb17",
+  "changed": true,
+  "beforeHash": "f54ee9f0ce33213c270f6e8458089c1c7978b8d514582492b5bdeeecca6116b1",
+  "afterHash": "5427b0bd032ec55a5b5a49452efac20361ae59220a596d805368505eeeabc4ab",
+  "output": "│\n●   pi  Agent detected — installing non-interactively\n\u001b[?25l│\n◇  Source: https://gitee.com/wind_info/wind-skills.git\n\u001b[?25h\u001b[?25l│\n◒  Cloning repository…\u001b[1G\u001b[J◐  Cloning repository…\u001b[1G\u001b[J◓  Cloning repository…\u001b[1G\u001b[J◑  Cloning repository…\u001b[1G\u001b[J◒  Cloning repository…\u001b[1G\u001b[J◐  Cloning repository…\u001b[1G\u001b[J◓  Cloning repository…\u001b[1G\u001b[J◑  Cloning repository…\u001b[1G\u001b[J◒  Cloning repository….\u001b[1G\u001b[J◐  Cloning repository….\u001b[1G\u001b[J◓  Cloning repository….\u001b[1G\u001b[J◑  Cloning repository….\u001b[1G\u001b[J◒  Cloning repository….\u001b[1G\u001b[J◐  Cloning repository….\u001b[1G\u001b[J◇  Repository cloned\n\u001b[?25h\u001b[?25l│\n\u001b[1G\u001b[J◒  Discovering skills…\u001b[1G\u001b[J◇  Found 78 skills\n\u001b[?25h│\n●  Selected 1 skill: wind-mcp-skill\n\u001b[?25l│\n\u001b[1G\u001b[J◇  Detected 9 agents: Antigravity, Antigravity CLI, Cline, Codex, Cursor +4 more\n\u001b[?25h│\n●  Installing to: Trae, Cline, Codex, Cursor, Gemini CLI +46 more\n│\n◇  Installation Summary\n│    ~\\.agents\\skills\n│      wind-mcp-skill\n│        universal (49): Antigravity CLI, Cline, Codex +46 more\n│        symlink: Antigravity, Trae\n│        overwrites (50): Antigravity, Antigravity CLI, Cline +47 more\n\u001b[?25l│\n\u001b[1G\u001b[J◇  Installation complete\n\u001b[?25h│\n◆  Installed 1 skill\n│    ~\\.agents\\skills\n│      ✓ wind-mcp-skill\n│        universal (49): Antigravity CLI, Cline, Codex +46 more\n│        symlinked: Antigravity, Trae\n│\n└  Done! Review skills before use; they run with full agent permissions.\n\nnpm warn exec The following package was not found and will be installed: skills@1.12.2\nnpm notice\nnpm notice New minor version of npm available! 11.9.0 -> 11.21.3\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v11.21.3\nnpm notice To update run: npm install -g npm@11.21.3\nnpm notice"
+}
